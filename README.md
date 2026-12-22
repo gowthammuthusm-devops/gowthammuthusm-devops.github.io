@@ -43,7 +43,7 @@ Visit http://localhost:8000.
 - js/main.js — theme toggle, mobile menu, active-section highlight, scroll reveal
 - assets/og-image.png — 1200×630 preview image shown when the link is shared on LinkedIn, Slack, WhatsApp, etc.
 - assets/favicon.svg — browser tab icon
-- assets/Gowtham_Muthusamy_Public_Resume.pdf — privacy-safe downloadable resume
+- assets/Gowtham_Muthusamy_Resume.pdf — downloadable resume
 - .nojekyll — serves files as-is on GitHub Pages
 
 ## After you know your GitHub username
@@ -53,7 +53,6 @@ Replace every `YOUR-USERNAME` in index.html (canonical URL, og:url, og:image, Gi
 ## Review before publishing
 
 - Confirm public display of employment, dates, location, education and certification. The certification date is from the resume; the AWS link is general, not an individual credential verification. Add a verified badge URL only if you have one.
-- The public resume excludes phone number, personal email, client names and unverified performance metrics.
 - The three professional examples are anonymized summaries and their diagrams are illustrative, not actual client architectures.
 - The three planned labs are proposals, not finished repositories. No fake GitHub repository URLs are included. Once labs are complete, change their status and add authentic repository URLs and locally produced diagrams to the matching cards.
 - Add your actual GitHub profile link in the contact section after confirming the username. The existing LinkedIn link is taken from the supplied resume.
